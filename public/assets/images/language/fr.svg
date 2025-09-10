@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="250" viewBox="0 0 250 250">
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_335" data-name="Ellipse 335" cx="125" cy="125" r="125" transform="translate(-16074 21613)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="French" transform="translate(16074 -21613)">
+    <g id="Mask_Group_93" data-name="Mask Group 93" clip-path="url(#clip-path)">
+      <g id="Flag_of_France" transform="translate(-16136.501 21612.998)">
+        <rect id="Rectangle_17962" data-name="Rectangle 17962" width="375.002" height="250.001" fill="#ce1126"/>
+        <rect id="Rectangle_17963" data-name="Rectangle 17963" width="250.001" height="250.001" fill="#fff"/>
+        <rect id="Rectangle_17964" data-name="Rectangle 17964" width="125.001" height="250.001" fill="#002654"/>
+      </g>
+    </g>
+  </g>
+</svg>

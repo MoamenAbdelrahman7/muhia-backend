@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="250" viewBox="0 0 250 250"><script xmlns=""/>
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_305" data-name="Ellipse 305" cx="125" cy="125" r="125" transform="translate(-18286 21613)" fill="#fff"/>
+    </clipPath>
+    <clipPath id="clip-path-2">
+      <path id="Path_16233" data-name="Path 16233" d="M125,250A125,125,0,1,1,250,125,125,125,0,0,1,125,250Z" transform="translate(86.28 13.285)" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Chinese" transform="translate(18286 -21613)">
+    <g id="Mask_Group_85" data-name="Mask Group 85" clip-path="url(#clip-path)">
+      <g id="Layer_2" data-name="Layer 2" transform="translate(-18372.279 21599.715)">
+        <g id="Button">
+          <g id="Chinese-2" data-name="Chinese">
+            <g id="Group_17578" data-name="Group 17578" clip-path="url(#clip-path-2)">
+              <rect id="Rectangle_17933" data-name="Rectangle 17933" width="422.56" height="276.57" fill="#cb1d23"/>
+              <path id="Path_16228" data-name="Path 16228" d="M124.8,89.984l5.531-18.026-14.52-11.211H133.84l5.581-18.026L145,60.747l18.026.049L148.459,71.958l5.531,18.026L139.421,78.872Z" fill="#f7de29"/>
+              <path id="Path_16229" data-name="Path 16229" d="M175.079,103.714l6.075,2.371,4.247-4.84-.444,6.371,6.075,2.371-6.322,1.58-.494,6.371-3.507-5.383-6.371,1.531,4.2-4.939Z" fill="#f7de29"/>
+              <path id="Path_16230" data-name="Path 16230" d="M207.922,64.352l-6.371-1.136-3.062,5.68-.889-6.371-6.371-1.136,5.828-2.815-.889-6.371,4.494,4.593,5.828-2.815-3.013,5.729Z" fill="#f7de29"/>
+              <path id="Path_16231" data-name="Path 16231" d="M194.488,97.59l1.926-6.371-5.136-3.951,6.371-.049,1.975-6.322,2.025,6.371h6.371l-5.186,3.951,1.976,6.371-5.186-3.9Z" fill="#f7de29"/>
+              <path id="Path_16232" data-name="Path 16232" d="M175.474,34.423l5.927,2.716,4.4-4.692-.741,6.371,5.877,2.716-6.371,1.235-.84,6.42-3.161-5.63-6.371,1.185,4.445-4.692Z" fill="#f7de29"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+<script xmlns=""/></svg>

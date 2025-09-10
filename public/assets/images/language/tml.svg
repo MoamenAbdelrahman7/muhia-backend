@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="250" viewBox="0 0 250 250">
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_308" data-name="Ellipse 308" cx="125" cy="125" r="125" transform="translate(-16624 21613)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Tamil" transform="translate(16624 -21613)">
+    <g id="Mask_Group_91" data-name="Mask Group 91" clip-path="url(#clip-path)">
+      <g id="Bicolor_flag_of_Tamil_Eelam" transform="translate(-16677.572 21613)">
+        <rect id="Rectangle_17959" data-name="Rectangle 17959" width="357.143" height="250" fill="#f6e70e"/>
+        <rect id="Rectangle_17960" data-name="Rectangle 17960" width="357.143" height="125" fill="#db0d0d"/>
+      </g>
+      <g id="Rectangle_17961" data-name="Rectangle 17961" transform="translate(-16624 21613)" fill="none" stroke="#000" stroke-width="8">
+        <rect width="250" height="250" rx="125" stroke="none"/>
+        <rect x="4" y="4" width="242" height="242" rx="121" fill="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

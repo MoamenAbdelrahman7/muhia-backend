@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="250" viewBox="0 0 250 250">
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_305" data-name="Ellipse 305" cx="125" cy="125" r="125" transform="translate(-17746 21613)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Bangla" transform="translate(17746 -21613)">
+    <g id="Mask_Group_87" data-name="Mask Group 87" clip-path="url(#clip-path)">
+      <g id="Ñëîé_1" data-name="Ñëîé 1" transform="translate(-17746 21613)">
+        <g id="bangali">
+          <path id="Path_16235" data-name="Path 16235" d="M242.637,82.641h0l-.048-.133-.023-.066h0a125.065,125.065,0,0,0-235.131,0h0l-.024.066-.048.133h0a125.533,125.533,0,0,0,0,84.718h0l.048.133.024.066h0a125.065,125.065,0,0,0,235.13,0h0l.023-.066.048-.133h0a125.522,125.522,0,0,0,0-84.718ZM89.182,195.14A70.14,70.14,0,1,1,159.322,125a70.14,70.14,0,0,1-70.14,70.14Z" fill="#006a4e"/>
+          <circle id="Ellipse_306" data-name="Ellipse 306" cx="70.14" cy="70.14" r="70.14" transform="translate(19.042 54.86)" fill="#f42a41"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="250" viewBox="0 0 250 250"><script xmlns=""/>
+  <defs>
+    <clipPath id="clip-path">
+      <circle id="Ellipse_305" data-name="Ellipse 305" cx="125" cy="125" r="125" transform="translate(-17206 21613)" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <g id="Indonesian" transform="translate(17206 -21613)">
+    <g id="Mask_Group_89" data-name="Mask Group 89" clip-path="url(#clip-path)">
+      <g id="_04_Indonesian" data-name="04 Indonesian" transform="translate(-17268.5 21613)">
+        <path id="Path_16239" data-name="Path 16239" d="M0,0H375V250H0Z" fill="#fff"/>
+        <path id="Path_16240" data-name="Path 16240" d="M0,0H375V125H0Z" fill="red"/>
+      </g>
+    </g>
+  </g>
+<script xmlns=""/></svg>
